@@ -1,4 +1,4 @@
-# UniPack 4.0.2 — Unicode Studio
+# UniPack 4.0.3 — Unicode Studio
 
 A fast, 100% offline **Unicode 18.0 Character Inspector & Code Generator** available as both a **Standalone Windows Desktop App** and a **Visual Studio Code Extension**.
 
@@ -10,5 +10,5 @@ A fast, 100% offline **Unicode 18.0 Character Inspector & Code Generator** avail
 
 ## Downloads
 Go to the **[Releases](../../releases)** section to download the latest version:
-- **`UniPack-4.0.2.exe`** — Standalone single-file Windows Desktop application (no installation or extra DLLs required).
-- **`unipack-4.0.2.vsix`** — Extension package for Visual Studio Code (`Extensions` -> `...` -> `Install from VSIX...`).
+- **`UniPack-4.0.3.exe`** — Standalone single-file Windows Desktop application (no installation or extra DLLs required).
+- **`unipack-4.0.3.vsix`** — Extension package for Visual Studio Code (`Extensions` -> `...` -> `Install from VSIX...`).
